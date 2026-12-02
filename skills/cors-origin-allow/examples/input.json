@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "https://app.example",
+    "https://admin.example"
+  ],
+  "used": [
+    "https://app.example"
+  ]
+}
